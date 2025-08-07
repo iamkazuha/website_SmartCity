@@ -1,0 +1,9 @@
+<x-layout>
+    <x-user></x-user>
+    <x-hero></x-hero>
+    <x-about></x-about>
+    <x-program></x-program>
+    <x-card></x-card>
+    <x-gallery></x-gallery>
+    <x-footer></x-footer>
+</x-layout>
